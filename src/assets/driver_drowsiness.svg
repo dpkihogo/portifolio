@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    
+    <!-- Accent Cyan Gradient -->
+    <linearGradient id="cyanGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+
+    <!-- Card Background -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1920" height="1080" fill="url(#bgGradient)" />
+
+  <!-- Grid Lines Overlay -->
+  <g stroke="#334155" stroke-width="1" stroke-opacity="0.2">
+    <path d="M0 180 H1920 M0 360 H1920 M0 540 H1920 M0 720 H1920 M0 900 H1920" />
+    <path d="M320 0 V1080 M640 0 V1080 M960 0 V1080 M1280 0 V1080 M1600 0 V1080" />
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="120" y="220" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="64" fill="#ffffff" letter-spacing="2">
+    DRIVER DROWSINESS DETECTION
+  </text>
+  <text x="120" y="280" font-family="'Segoe UI', Roboto, sans-serif" font-weight="600" font-size="32" fill="url(#cyanGlow)" letter-spacing="1.5">
+    REAL-TIME EDGE AI &amp; COMPUTER VISION SYSTEM
+  </text>
+
+  <!-- Main System UI Mockup Card -->
+  <rect x="120" y="350" width="1050" height="600" rx="16" fill="url(#cardBg)" stroke="#38bdf8" stroke-width="2" />
+  
+  <!-- UI Header Bar -->
+  <rect x="120" y="350" width="1050" height="60" rx="16" fill="#0f172a" />
+  <circle cx="160" cy="380" r="10" fill="#ef4444" />
+  <circle cx="195" cy="380" r="10" fill="#eab308" />
+  <circle cx="230" cy="380" r="10" fill="#22c55e" />
+  <text x="270" y="386" font-family="monospace" font-size="20" fill="#94a3b8">libcamerify python3 detect_drowsiness_pi.py</text>
+
+  <!-- Camera Vision Box -->
+  <rect x="160" y="450" width="550" height="420" rx="8" fill="#020617" stroke="#334155" stroke-width="2" />
+  
+  <!-- Bounding Box Sim (Eye ROI) -->
+  <rect x="300" y="550" width="270" height="180" fill="none" stroke="#22c55e" stroke-width="3" stroke-dasharray="8,8" />
+  <rect x="340" y="600" width="80" height="50" fill="none" stroke="#38bdf8" stroke-width="2" />
+  <rect x="450" y="600" width="80" height="50" fill="none" stroke="#38bdf8" stroke-width="2" />
+  <text x="300" y="540" font-family="monospace" font-weight="bold" font-size="18" fill="#22c55e">FACE_DETECTED [CONFIDENCE: 98.4%]</text>
+
+  <!-- HUD Telemetry Panel -->
+  <rect x="740" y="450" width="390" height="420" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="2" />
+  <text x="770" y="500" font-family="sans-serif" font-weight="bold" font-size="22" fill="#ffffff">SYSTEM METRICS</text>
+  
+  <text x="770" y="570" font-family="monospace" font-size="18" fill="#94a3b8">FRAME RATE:</text>
+  <text x="960" y="570" font-family="monospace" font-weight="bold" font-size="22" fill="#38bdf8">14.88 FPS</text>
+  
+  <text x="770" y="640" font-family="monospace" font-size="18" fill="#94a3b8">ACCURACY:</text>
+  <text x="960" y="640" font-family="monospace" font-weight="bold" font-size="22" fill="#22c55e">95.47%</text>
+
+  <text x="770" y="710" font-family="monospace" font-size="18" fill="#94a3b8">LOOP LATENCY:</text>
+  <text x="960" y="710" font-family="monospace" font-weight="bold" font-size="22" fill="#eab308">67.2 ms</text>
+
+  <rect x="770" y="760" width="330" height="70" rx="8" fill="#020617" stroke="#22c55e" stroke-width="2" />
+  <text x="800" y="802" font-family="sans-serif" font-weight="bold" font-size="20" fill="#22c55e">STATUS: MONITORING</text>
+
+  <!-- Side Hardware Spec Cards -->
+  <rect x="1230" y="350" width="570" height="180" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5" />
+  <text x="1270" y="410" font-family="sans-serif" font-weight="bold" font-size="28" fill="#ffffff">HARDWARE ENGINE</text>
+  <text x="1270" y="460" font-family="sans-serif" font-size="20" fill="#94a3b8">Raspberry Pi 3B+ • Broadcom BCM2837B0</text>
+  <text x="1270" y="495" font-family="sans-serif" font-size="20" fill="#94a3b8">CSI Camera Board v2 • 3.5mm Headphone Jack</text>
+
+  <rect x="1230" y="560" width="570" height="180" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5" />
+  <text x="1270" y="620" font-family="sans-serif" font-weight="bold" font-size="28" fill="#ffffff">AI &amp; VISION STACK</text>
+  <text x="1270" y="670" font-family="sans-serif" font-size="20" fill="#94a3b8">MobileNetV2 (Quantized .tflite)</text>
+  <text x="1270" y="705" font-family="sans-serif" font-size="20" fill="#94a3b8">Google LiteRT • OpenCV V4L2 Engine</text>
+
+  <rect x="1230" y="770" width="570" height="180" rx="16" fill="url(#cardBg)" stroke="#334155" stroke-width="1.5" />
+  <text x="1270" y="830" font-family="sans-serif" font-weight="bold" font-size="28" fill="#ffffff">ACTUATION ENGINE</text>
+  <text x="1270" y="880" font-family="sans-serif" font-size="20" fill="#94a3b8">Asynchronous 1500Hz Audio Forking</text>
+  <text x="1270" y="915" font-family="sans-serif" font-size="20" fill="#94a3b8">0.8s Temporal Validation Threshold</text>
+</svg>
