@@ -70,7 +70,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <p className="text-sm text-text-muted mb-1">Location</p>
-                    <p className="text-text-primary">Tanzania</p>
+                    <p className="text-text-primary">Dar Es Salaam, Tanzania</p>
                   </div>
                 </div>
               </div>
@@ -79,7 +79,7 @@ export default function Contact() {
                 <p className="text-sm text-text-muted mb-4">Connect with me</p>
                 <div className="flex gap-3">
                   <a
-                    href="https://github.com/Mrdavidkihogo"
+                    href="https://github.com/dpkihogo"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="p-3 rounded-xl glass glass-hover text-text-secondary hover:text-accent transition-all duration-200"

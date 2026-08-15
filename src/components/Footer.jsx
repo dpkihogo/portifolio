@@ -54,7 +54,7 @@ export default function Footer() {
           {/* Social & Back to Top */}
           <div className="flex items-center justify-end gap-3">
             <a
-              href="https://github.com/Mrdavidkihogo"
+              href="https://github.com/dpkihogo"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-lg text-text-muted hover:text-accent hover:bg-dark-surface-2 transition-all duration-200"
